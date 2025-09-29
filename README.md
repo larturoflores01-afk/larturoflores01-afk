@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 👋 ¡Hola! Soy MSc. Luis Arturo Flores Castro
 Profesional en **Tecnología y Desarrollo de Software** con **más de 20 años de experiencia**, especializado en la integración y aplicación de **Inteligencia Artificial (IA) y Machine Learning (ML)**. Mi trayectoria se centra en liderar la **transformación digital** y la **innovación** en sectores como **finanzas, salud y educación**.
 

@@ -18,9 +18,9 @@ Mi enfoque combina el liderazgo técnico con una visión estratégica, asegurand
 
 ## 🛠️ Habilidades Clave
 
-| Área | Habilidades (Ejemplo de Insignias - *solo texto en este borrador*) |
+| Área | Habilidades|
 |---|---|
-| **Metodología** | `Scrum Master` `Agile` `Liderazgo de Equipos` |
+| **Metodología** | `Scrum Master` `Ágil` `Liderazgo de Equipos` |
 | **Tecnología** | `Inteligencia Artificial` `Machine Learning` `Arquitectura de Software` `Automatización de Procesos` |
 | **Educación** | `LMS` `SCORM-ADL` `Diseño Instruccional` `Capacitación Docente` |
 
